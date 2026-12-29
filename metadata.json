@@ -1,0 +1,6 @@
+{
+  "name": "Hearth & Flour — Bakery Ledger",
+  "description": "Track daily bakery sales, wholesale orders, ingredient costs, payroll, and monthly profit margins in one clean ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
